@@ -1,0 +1,6 @@
+- Never modify or delete user-supplied local audio files.
+- Only use non-DRM YouTube/YouTube Music references and never bypass DRM.
+- Never fabricate missing timestamps in plain text parsers.
+- Skip line-synced records unless `accept_line_sync=True`.
+- Re-parse accepted records; require ≥90% word coverage with ≥10 timed words and never trust provider labels.
+- Make no accuracy claims; every change needs a training run and eval vs the `353.17 ms` legacy anchor before adoption.

@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtualenvs
+.venv/
+venv/
+
+# Test / cache artifacts
+.pytest_cache/
+.pytest_tmp/
+.mypy_cache/
+.ruff_cache/
+
+# Local data: Unison corpus, exports, streaming JSONL manifests, checkpoints,
+# and strictly-temporary per-batch audio (never retained permanently).
+data/
+
+# Never commit authentication material or personal cookie/browser dumps.
+cookies.txt
+cookies.json
+*www.youtube.com_cookies.json
+*cookies*.json
+
+# Generated alignment outputs
+out/
+
+# Local scratch lyric samples
+lrc.txt
+lrc2.txt
+lrc_plain.txt
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local lyric scratch samples (any numbered variant)
+lrc*.txt
+
+# One-off scratch scripts
+scripts/_*tmp*.py
+scripts/_par_*.py
+
+# HTML / coverage tooling noise
+htmlcov/
+.coverage
+coverage.xml
+
+# OS noise (Windows)
+Desktop.ini
+ehthumbs.db
+
+# Node / frontend tooling if ever introduced
+node_modules/
+
+# Generated diagnostics / eval artifacts (never publish dataset outputs)
+reports/
+*.eval.json
+*diagnostic*.json
+
+# Training configs with local paths are per-machine; presets generate them
+vey-lrc-v7-clean-run1.toml
